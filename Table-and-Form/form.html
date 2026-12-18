@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORM</title>
+</head>
+<body>
+    <br>
+    <form action="/register" method="get">
+        <label for="name">USERNAME</label>
+        <input type="text" name="Username" id="name" placeholder="enter name" ><br><br>
+        <label for="num">NUMBER</label>
+        <input type="number" name="num" id="num" placeholder="enter number"><br><br>
+        <label for="mail">EMAIL</label>
+        <input type="email" name="email" id="mail" placeholder="missolivia@gmail.com"><br><br>
+        <label for="date">DATE</label>
+        <input type="date" name="date" id="date" placeholder="03/08/1999"><br><br>
+        <label for="pwd">PASSWORD</label>
+        <input type="password" name="pwd" id="pwd" placeholder="*************"><br><br>
+        <label for="tel" >TELEPHONE</label>
+        <input type="tel" name="contact number" id="tel" placeholder="08012345678" readonly><br><br>
+        <label for="file">ADD FILE</label>
+        <input type="file" name="file" id="file" placeholder="any file"><br><br>
+        <br><hr><br>
+
+        <input type="checkbox" name="course" id="chem"> CHEMISTTRY <br>
+        <input type="checkbox" name="course" id="phy"> PHYSICS <br>
+        <input type="checkbox" name="course" id="bio"> BIOLOGY <br>
+        <input type="checkbox" name="course" id="eng">ENGLISH <br><hr><br>
+
+        <h3>RADIO PRACTICE</h3>
+        <input type="radio" name="gender" id="male" value="MALE"> 
+        <label for="male">MALE</label> <br>
+        <input type="radio" name="gender" id="female" value="FEMALE"> 
+        <label for="female">FEMALE</label> <br>
+        <input type="radio" name="gender" id="others" value="OTHERS"> 
+        <label for="others">OTHERS</label> <br>
+        <hr>
+
+        <label for="textA">COMMENT</label>
+        <textarea name="COMMENT" id="textA" placeholder="TELL US YOUR MIND"></textarea><br><hr><br>
+        <label for="country">SELECT COUNTRY</label>
+        <select name="COUNTRY" id="country">
+            <option value="select country">SELECT COUNTRY</option>
+            <option value="NIGERIA"> NIGERIA</option>
+            <option value="GHANA"> GHANA</option>
+            <option value="CANADA">CANADA</option>
+            <option value="JAPAN">JAPAN</option>
+            <option value="SPAIN">SPAeIN</option>
+            <br><hr><br>
+
+           
+            
+        </select>
+<br><hr><br>
+<label for="submit">SUBMIT</label>
+<input type="submit" value="SUBMIT" id="submit"><br><hr><br>
+<label for="">RESET</label>
+<input type="reset" value="RESET">
+
+
+    </form>
+    
+</body>
+</html>
